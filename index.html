@@ -224,15 +224,23 @@
     </div>
     <div class="contact-layout reveal">
       <div class="contact-form">
+      <form id="contact-form" action="https://formspree.io/f/xpwzgkab" method="POST">
         <div class="form-row">
-          <div class="form-group"><label>Your name</label><input type="text" placeholder="Maria Oliveira"></div>
-          <div class="form-group"><label>Company</label><input type="text" placeholder="Acme Corp"></div>
+          <div class="form-group"><label for="name">Your name</label><input id="name" type="text" name="name" placeholder="Maria Oliveira" required></div>
+          <div class="form-group"><label for="company">Company</label><input id="company" type="text" name="company" placeholder="Acme Corp" required></div>
         </div>
-        <div class="form-group"><label>Work email</label><input type="email" placeholder="maria@acme.com"></div>
-        <div class="form-group"><label>What are you trying to solve?</label><textarea rows="5" placeholder="Describe your current bottleneck, system, or challenge. The more specific, the better."></textarea></div>
-        <button class="form-submit">Send message →</button>
+        <div class="form-group"><label for="email">Work email</label><input id="email" type="email" name="email" placeholder="maria@acme.com" required></div>
+        <div class="form-group"><label for="message">What are you trying to solve?</label><textarea id="message" name="message" rows="5" placeholder="Describe your current bottleneck, system, or challenge. The more specific, the better." required></textarea></div>
+        <button type="submit" class="form-submit" id="submit-btn">Send message →</button>
         <p style="font-size:.75rem;color:var(--faint);margin-top:.5rem">I respond to qualified inquiries within 24 hours.</p>
-      </div>
+        <div id="form-success" style="display:none;margin-top:1rem;padding:1rem 1.25rem;background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.2);border-radius:3px;font-size:.875rem;color:#22c55e;font-family:var(--font-mono);letter-spacing:.04em;">
+          ✓ Message sent — I'll be in touch within 24 hours.
+        </div>
+        <div id="form-error" style="display:none;margin-top:1rem;padding:1rem 1.25rem;background:rgba(231,76,60,.08);border:1px solid rgba(231,76,60,.2);border-radius:3px;font-size:.875rem;color:#e74c3c;font-family:var(--font-mono);letter-spacing:.04em;">
+          ✗ Something went wrong. Please email directly at hello@santos-inc.com
+        </div>
+      </form>
+    </div>
       <div class="contact-info">
         <p class="contact-cta-text">If you're a CTO, operations director, or project lead dealing with a CRM that doesn't work, processes that don't scale, or integrations that keep breaking — let's have a direct conversation.</p>
         <div class="contact-links">
