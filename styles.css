@@ -205,3 +205,13 @@ footer{padding:2.5rem 2.5rem;border-top:1px solid var(--border);display:flex;ali
   .industries-grid{grid-template-columns:1fr}
   .trusted-logos{grid-template-columns:1fr}
 }
+
+/* COOKIE CONSENT */
+.cookie-banner{position:fixed;left:1.25rem;right:1.25rem;bottom:1.25rem;z-index:200;max-width:640px;margin:0 auto;background:var(--graphite);border:1px solid var(--border-bright);border-radius:6px;padding:1.25rem 1.5rem;display:flex;gap:1.25rem;align-items:center;box-shadow:0 12px 40px rgba(0,0,0,.45);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s ease,transform .3s ease}
+.cookie-banner.open{opacity:1;transform:none;pointer-events:auto}
+.cookie-text{font-size:.85rem;color:var(--muted);line-height:1.6;margin:0}
+.cookie-actions{display:flex;gap:.6rem;flex-shrink:0}
+.cookie-btn{padding:.6rem 1.2rem;font-size:.85rem}
+.cookie-settings-link{background:none;border:none;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+.cookie-settings-link:hover{color:var(--accent)}
+@media (max-width:600px){.cookie-banner{flex-direction:column;align-items:stretch}.cookie-actions{justify-content:flex-end}}
