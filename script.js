@@ -50,6 +50,7 @@ if (form) form.addEventListener('submit', async (e) => {
     });
     if (res.ok) {
       form.reset();
+      if (window.fbq) fbq('track', 'Lead');
       formStatus.textContent = "✓ Message sent — I'll be in touch within 24 hours.";
       formStatus.className = 'form-status visible success';
       submitBtn.textContent = 'Message sent ✓';
